@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Assets/favicon.png" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Spartan:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>The Designer's Cafe</title>
+</head>
+<style>
+    .hero-reservation {
+    background-image: url(Assets/bg1.svg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height:100vh;
+    width: 100%;
+    padding-top: 0; 
+    }
+.hero-reservation { position: relative; }
+
+.reservation-card{
+   background: url(Assets/reserve-note.svg);
+   background-position: center;
+   background-size: cover;
+  width:40%;
+  height: 60%;
+  flex-direction: column;
+  padding: 28px 36px;
+  border-radius: 6px;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+  text-align: center;
+  border: 1px solid rgba(0,0,0,0.08);
+  font-family: 'Poppins', sans-serif;
+  z-index: 1;
+}
+
+.reservation-card h2{
+  margin:0 0 14px;
+  font-size:34px;
+  line-height:1;
+  font-weight:bold;
+  letter-spacing:0.5px;
+}
+
+.reservation-form{ 
+    margin-left: 64px;
+    display:block; 
+     align-items: stretch;
+}
+
+.reservation-form label{
+  display:block;
+  font-weight:bold;
+  text-align:left;
+  margin:12px 0 6px;
+  color:#2f231f;
+  font-size: 30px;
+}
+
+.reservation-form input[type="text"]{
+  width:100%;
+  padding:12px 14px;
+  border:2px solid #e0d6cc;
+  border-radius:4px;
+  background:#fff;
+  box-sizing:border-box;
+  font-size:16px;
+  margin-top:1px;
+}
+.reservation-form input[type="date"],.reservation-form input[type="time"]{
+      width:300px;
+  padding:12px 14px;
+  border:2px solid #e0d6cc;
+  border-radius:4px;
+  background:#fff;
+  box-sizing:border-box;
+  font-size:16px;
+  margin-top:-8px;
+}
+.reservation-form .row{
+  display:flex;
+  gap:75px;
+  margin-top:10px;
+}
+
+.form-actions{
+  margin-top:auto;
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  margin-top: 60px;
+}
+.btn{
+  padding:8px 16px;
+  border-radius:6px;
+  border:none;
+  cursor:pointer;
+  font-weight:bold;
+  font-size: 25px;
+}
+.btn-enter{
+  background:#c9925f;
+  color:#fff;
+}
+.btn-cancel{
+  background:#5b2b1f;
+  color:#fff;
+}
+    </style>
+<body>
+  <nav>
+  <a href="index.html" class="brand">
+    <img src="Assets/favicon.png" alt="logo">
+    <h1>The Designer's Cafe</h1>
+  </a>
+
+  <ul class="nav-list">
+    <li><a href="Menu.html">Menu</a></li>
+    <li><a class="nav-link active"href="Reserve.html"> Reservation</a></li>
+  </ul>
+</nav>
+    <section class="hero-reservation">
+  <div class="reservation-card">
+        <h2 id="reservation-title">Venue<br>Reservation</h2>
+        <form class="reservation-form" action="#" method="post">
+          <label for="res-name">Name:</label>
+          <input id="res-name" name="name" type="text" required>
+
+          <label for="res-contact">Phone / Email:</label>
+          <input id="res-contact" name="contact" type="text" required>
+
+          <div class="row">
+            <div class="col">
+              <label for="res-date">Date:</label>
+              <input id="res-date" name="date" type="date" required>
+            </div>
+            <div class="col">
+              <label for="res-time">Time:</label>
+              <input id="res-time" name="time" type="time" required>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-enter">Enter</button>
+            <button type="reset" class="btn btn-cancel">Cancel</button>
+          </div>
+        </form>
+      </div>
+  </section>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h3>Designers' Cafe</h3>
+          <p>Brewing connections, one cup at a time<br>Open daily 4pm–12am</p>
+          <p><a href="https://www.facebook.com/profile.php?id=61568501014928" class="footer-link">Follow our Facebook Page</a></p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact Us:</h3>
+          <p><a href="mailto:designerscafeshop@gmail.com" class="footer-link">designerscafeshop@gmail.com</a><br>
+          +63 09615235176</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Store Location</h3>
+          <p><a href="https://www.google.com/maps/place/Designers'+Cafe/@14.5428811,121.0572611,17z/data=!3m1!4b1!4m6!3m5!1s0x3397c9c9d8589a75:0xfbec94a98dc36ea9!8m2!3d14.5428811!4d121.0598414!16s%2Fg%2F11lyccs7gj?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" class="footer-link">Google Maps</a></p>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <div class="footer-bottom">
+        <p>© Designers' Cafe</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

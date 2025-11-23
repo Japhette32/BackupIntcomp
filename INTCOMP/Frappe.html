@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="Assets/favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Spartan:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>The Designer's Cafe</title>
+  </head>
+  <style>
+    #div6frappe {
+      grid-column: 1/4;
+      grid-row-start: 3;
+      grid-column-start: 2;
+      text-align: center;
+      background-color: #d6baa6;
+      font-size: 20px;
+      font-family: "Poppins";
+      height: 145px;
+      padding-top: 0px;
+    }
+    #div6frappe h3 {
+      font-size: 35px;
+    }
+    #div6frappe .addons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: start;
+    }
+
+    #div6frappe .addon {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 10px;
+      background: transparent;
+    }
+
+    #div6frappe .addon .name {
+      font-weight: 600;
+      color: #2f231f;
+      text-align: left;
+    }
+
+    #div6frappe .addon .addon-price {
+      font-weight: 700;
+      color: #2b2b2b;
+      text-align: right;
+    }
+    #frappetitle {
+      border-bottom: 2px solid black;
+      font-size: 33px;
+      text-align: left;
+      padding: 0px;
+    }
+    #frappetitlewpm {
+      border-bottom: 2px solid black;
+      font-size: 25px;
+    }
+    #pricefrappe {
+      font-size: 33px;
+      padding: 0;
+      margin: 0;
+      text-align: left;
+    }
+  </style>
+  <body>
+  <nav>
+  <a href="index.html" class="brand">
+    <img src="Assets/favicon.png" alt="logo">
+    <h1>The Designer's Cafe</h1>
+  </a>
+
+  <ul class="nav-list">
+    <li><a class="nav-link active" href="Menu.html">Menu</a></li>
+    <li><a href="Reserve.html"> Reservation</a></li>
+  </ul>
+</nav>
+    <section class="menu-hero"></section>
+
+    <section class="menu">
+      <div class="menu-container">
+        <main class="menu-grid" aria-label="Menu items">
+          <h2 class="section-title">Drinks/Frappe Series</h2>
+
+          <div class="items-grid coffee" id="drinks-grid">
+            <article class="menu-item">
+              <h3 class="title-with-icon" id="frappetitle">
+                Chocolate
+                <img class="icon" src="Assets/pencil.svg" alt="edit" />
+              </h3>
+              <p id="pricefrappe">22oz - ₱150</p>
+            </article>
+
+            <article class="menu-item">
+              <h3 class="title-with-icon" id="frappetitle">
+                Irish Vanilla
+                <img class="icon" src="Assets/ruler.svg" alt="edit" />
+              </h3>
+              <p id="pricefrappe">22oz - ₱150</p>
+            </article>
+
+            <article class="menu-item">
+              <h3 id="frappetitle">Espresso Frappe</h3>
+              <p id="pricefrappe">22oz - ₱150</p>
+            </article>
+
+            <article class="menu-item">
+              <h3 class="title-with-icon" id="frappetitle">
+                Strawberry<img
+                  class="icon"
+                  src="Assets/pencil.svg"
+                  alt="edit"
+                />
+              </h3>
+              <p id="pricefrappe">22oz - ₱150</p>
+            </article>
+
+            <article class="menu-item">
+              <h3 class="title-with-icon" id="frappetitlewpm">
+                Wild Peppermint Mocha<img
+                  class="icon"
+                  src="Assets/ruler.svg"
+                  alt="edit"
+                />
+              </h3>
+              <p id="pricefrappe">22oz - ₱150</p>
+            </article>
+
+            <article class="menu-item">
+              <h3 id="frappetitle">Dark Mocha</h3>
+              <p id="pricefrappe">22oz - ₱150</p>
+            </article>
+
+            <article class="menu-item">
+              <h3 class="title-with-icon" id="frappetitlesbc">
+                Salted Butterscotch<img
+                  class="icon"
+                  src="Assets/pencil.svg"
+                  alt="edit"
+                />
+              </h3>
+              <p id="pricefrappe">22oz - ₱150</p>
+            </article>
+
+            <article class="menu-item" id="div6frappe">
+              <h3>Add-Ons</h3>
+              <div class="addons">
+                <div class="addon">
+                  <span class="name">Extra Whip</span>
+                  <span class="addon-price">- ₱20</span>
+                </div>
+
+                <div class="addon">
+                  <span class="name">Espresso Shot</span>
+                  <span class="addon-price">- ₱20</span>
+                </div>
+
+                <div class="addon">
+                  <span class="name">Extra Shot (Flavor)</span>
+                  <span class="addon-price">- ₱20</span>
+                </div>
+                <div class="addon">
+                  <span class="name">Soy or Oat Milk</span>
+                  <span class="addon-price">- ₱30</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </main>
+
+        <aside class="menu-sidebar" aria-label="Menu categories">
+          <div class="sidebar-section">
+            <h3>Drinks</h3>
+            <ul>
+              <li><a href="Coffee.html">Coffee Series</a></li>
+              <li><a id="active-menu" href="Frappe.html">Frappe</a></li>
+              <li><a href="Matcha.html">Matcha Series</a></li>
+              <li><a href="NonCoffee.html">Non-Coffee/Refreshments</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar-section">
+            <h3>Foods</h3>
+            <ul>
+              <li><a href="Foods.html">Rice Meals</a></li>
+              <li><a href="Foods.html">Pastas</a></li>
+              <li><a href="Foods.html">Snacks</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h3>Designers' Cafe</h3>
+          <p>Brewing connections, one cup at a time<br>Open daily 4pm–12am</p>
+          <p><a href="https://www.facebook.com/profile.php?id=61568501014928" class="footer-link">Follow our Facebook Page</a></p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact Us:</h3>
+          <p><a href="mailto:designerscafeshop@gmail.com" class="footer-link">designerscafeshop@gmail.com</a><br>
+          +63 09615235176</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Store Location</h3>
+          <p><a href="https://www.google.com/maps/place/Designers'+Cafe/@14.5428811,121.0572611,17z/data=!3m1!4b1!4m6!3m5!1s0x3397c9c9d8589a75:0xfbec94a98dc36ea9!8m2!3d14.5428811!4d121.0598414!16s%2Fg%2F11lyccs7gj?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" class="footer-link">Google Maps</a></p>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <div class="footer-bottom">
+        <p>© Designers' Cafe</p>
+      </div>
+    </div>
+  </footer>
+  </body>
+</html>
